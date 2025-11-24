@@ -1,0 +1,11 @@
+*.pub
+
+.env
+
+.terraform
+.terraform.lock.hcl
+
+terraform.*
+*.tfvars
+
+.DS_Store
